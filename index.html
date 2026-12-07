@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Burger 34 – burgers, momos and fries near Rajiv Gandhi College of Engineering, Bhiwapur Ward, Chandrapur. Open daily 12 PM to 10 PM.">
+  <title>Burger 34 | Chandrapur</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;800;900&family=Bebas+Neue&family=Figtree:wght@500;600&family=Inter:wght@500;600;900&family=Lilita+One&family=Paytone+One&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="navbar">
+    <a href="#home" class="logo">BURGER 34</a>
+
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#reserve">Reserve</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hamburger button (shown on tablets and phones) -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <!-- The hero is taller than the screen. Its inner "stage" sticks to the top
+         while you scroll, and script.js uses the scroll position to pull the
+         burger apart layer by layer. -->
+    <section class="hero red-section wave-bottom" id="home">
+      <div class="hero-stage">
+
+        <h1 class="hero-title gradient-text">BURGER 34</h1>
+
+        <!-- Each ingredient is its own transparent image, stacked in order -->
+        <div class="hero-burger" id="heroBurger" role="img" aria-label="A burger that separates into bun, lettuce, tomato, patty, cheese and bun as you scroll">
+          <div class="burger-shadow" id="burgerShadow"></div>
+          <img class="layer" src="images/burger/6-bottom-bun.webp" alt="" data-move="30" data-turn="0">
+          <img class="layer" src="images/burger/5-cheese.webp" alt="" data-move="18" data-turn="-2">
+          <img class="layer" src="images/burger/4-patty.webp" alt="" data-move="6" data-turn="1">
+          <img class="layer" src="images/burger/3-tomato.webp" alt="" data-move="-7" data-turn="2">
+          <img class="layer" src="images/burger/2-lettuce.webp" alt="" data-move="-20" data-turn="-2">
+          <img class="layer" src="images/burger/1-top-bun.webp" alt="" data-move="-35" data-turn="0">
+        </div>
+
+        <div class="hero-bottom" id="heroBottom">
+          <div class="hero-buttons">
+            <a href="#menu" class="btn btn-outline">MENU</a>
+            <a href="#reserve" class="btn btn-yellow">RESERVE</a>
+          </div>
+
+          <div class="hero-rating">
+            <div class="avatars">
+              <img src="images/avatar-1.webp" alt="Burger from Burger 34">
+              <img src="images/avatar-2.webp" alt="Burger from Burger 34">
+              <img src="images/avatar-3.webp" alt="Burger from Burger 34">
+            </div>
+            <p>Rated 4.7 on Google</p>
+          </div>
+        </div>
+
+        <p class="scroll-hint" id="scrollHint">Scroll to open the burger ↓</p>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT US ========== -->
+    <section class="about reveal" id="about">
+      <div class="about-image">
+        <img src="images/about--outlet.jpeg" alt="The Burger 34 outlet with its red outdoor seating in Chandrapur">
+      </div>
+
+      <div class="about-text">
+        <h2>About Us</h2>
+        <p>Burger 34 is a neighbourhood burger spot in Chandrapur, right near Rajiv Gandhi College of Engineering in Bhiwapur Ward. Our motto is simple: <em>It's your choice.</em></p>
+        <p>We make burgers in all kinds of styles, from the classic aloo tikki to big grilled burgers, plus crispy fries and fried momos, all served hot from our counter.</p>
+        <p>Sit at our outdoor tables, take it away, or order home delivery to selected areas of Chandrapur. Our guests rate us 4.7 on Google.</p>
+      </div>
+    </section>
+
+    <!-- ========== MENU ========== -->
+    <section class="menu red-section wave-top" id="menu">
+      <h2 class="section-title">MENU</h2>
+
+      <!-- Menu cards are filled in by script.js from the menuData array -->
+      <div class="menu-cards" id="menuCards">
+
+        <div class="splash">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <path d="M104 18c10 0 9 22 19 24s20-16 28-9-6 22 1 30 26-2 29 8-15 17-13 27 21 18 15 27-24-1-29 8 6 25-3 31-20-12-29-8-8 26-19 26-10-22-20-23-21 16-28 9 5-22-2-30-27-1-29-11 16-16 14-26-20-19-14-28 23 2 28-7-4-25 5-30 18 11 27 7 8-25 20-25z"/>
+            <circle cx="22" cy="178" r="7"/>
+            <circle cx="186" cy="26" r="6"/>
+            <circle cx="12" cy="70" r="4"/>
+          </svg>
+          <span>IT'S YOUR<br>CHOICE</span>
+        </div>
+
+      </div>
+
+      <p class="menu-note">Prices and availability change, so please call us or check Swiggy for today's menu.</p>
+    </section>
+
+    <!-- ========== LOCATION ========== -->
+    <section class="location red-section wave-bottom" id="location">
+      <!-- decorative dotted lines -->
+      <svg class="doodle" viewBox="0 0 1440 700" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-20 420 C 60 380, 120 300, 90 200 C 60 100, -40 120, 30 180 C 120 250, 260 220, 340 400 C 420 580, 520 600, 600 640"/>
+        <path d="M570 300 C 640 160, 820 150, 980 170 C 1040 180, 1080 120, 1040 80 C 990 40, 920 90, 960 150 C 1010 210, 1180 120, 1460 160"/>
+      </svg>
+
+      <h2 class="section-title">LOCATION</h2>
+
+      <div class="location-grid">
+        <div class="map-box">
+          <iframe
+            src="https://maps.google.com/maps?q=19.9348732,79.3074361&z=17&output=embed"
+            title="Map showing Burger 34, Chandrapur"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <div class="hours">
+          <h3 class="hours-title">OPENING HOURS</h3>
+
+          <p class="hours-day">Monday to Sunday</p>
+          <p class="hours-time">12:00 PM - 10:00 PM</p>
+
+          <p class="hours-day">Address</p>
+          <p class="hours-time small">Near Rajiv Gandhi College of Engineering &amp; Technology, Bhiwapur Ward, Prabuddha Nagar, Chandrapur, Maharashtra 442403</p>
+
+          <p class="hours-day">Call us</p>
+          <p class="hours-time"><a href="tel:+917558510923">+91 75585 10923</a></p>
+
+          <a href="https://maps.app.goo.gl/Jf4C9iG5BRPa7XkD7" target="_blank" rel="noopener" class="btn btn-yellow">DIRECTIONS</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== RESERVE / ENQUIRY ========== -->
+    <section class="reserve" id="reserve">
+      <h2 class="section-title">RESERVE</h2>
+      <p class="reserve-intro">Coming with a group or planning a big order? Send us your request on WhatsApp. It is only confirmed once our team replies or calls you back.</p>
+
+      <form class="reserve-form" id="reserveForm" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Rahul Sharma">
+        <small class="error" id="nameError"></small>
+
+        <label for="date">Date</label>
+        <input type="date" id="date">
+        <small class="error" id="dateError"></small>
+
+        <label for="time">Time</label>
+        <input type="time" id="time">
+        <small class="error" id="timeError"></small>
+
+        <label for="people">People</label>
+        <input type="number" id="people" min="1" max="30" placeholder="4">
+        <small class="error" id="peopleError"></small>
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" placeholder="9876543210">
+        <small class="error" id="phoneError"></small>
+
+        <label for="message">Order / message (optional)</label>
+        <textarea id="message" rows="3" placeholder="e.g. 6 Classic Aloo Tikki Burgers for takeaway"></textarea>
+
+        <button type="submit" class="submit-btn">Send request on WhatsApp</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+        <p class="form-alt">No WhatsApp? Call us on <a href="tel:+917558510923">+91 75585 10923</a></p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER / CONTACT ========== -->
+  <footer class="footer red-section wave-top" id="contact">
+    <div class="footer-links">
+      <div class="footer-group">
+        <h3>Follow us</h3>
+        <div class="icon-row">
+          <a href="https://www.instagram.com/burgerthirtyfour/" target="_blank" rel="noopener" class="icon-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6"/></svg>
+          </a>
+          <a href="https://www.swiggy.com/city/chandrapur/burger-34-babupeth-jairaj-nagar-rest442655" target="_blank" rel="noopener" class="icon-btn" aria-label="Order on Swiggy">
+            <svg viewBox="0 0 24 24"><path d="M6 7h12l-1.2 12.5a1.5 1.5 0 0 1-1.5 1.5H8.7a1.5 1.5 0 0 1-1.5-1.5z"/><path d="M9 7V5.5a3 3 0 0 1 6 0V7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-group">
+        <h3>Contact</h3>
+        <div class="icon-row">
+          <a href="tel:+917558510923" class="icon-btn" aria-label="Call Burger 34">
+            <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          </a>
+          <a href="https://maps.app.goo.gl/Jf4C9iG5BRPa7XkD7" target="_blank" rel="noopener" class="icon-btn" aria-label="Open in Google Maps">
+            <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <p class="footer-wordmark gradient-text">BURGER<br>34</p>
+
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> Burger 34. All rights reserved.</p>
+      <p>Bhiwapur Ward, Chandrapur</p>
+      <p class="footer-bottom-links">
+        <a href="https://www.swiggy.com/city/chandrapur/burger-34-babupeth-jairaj-nagar-rest442655" target="_blank" rel="noopener">Order on Swiggy</a>
+        <a href="#home">Back to top</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
